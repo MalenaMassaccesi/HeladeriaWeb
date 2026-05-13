@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Heladeria.Abstactions/Heladeria.Abstactions.csproj" />
+  <Project Path="Heladeria.Application/Heladeria.Application.csproj" />
+  <Project Path="Heladeria.DataAccess/Heladeria.DataAccess.csproj" />
+  <Project Path="Heladeria.Entities/Heladeria.Entities.csproj" />
+  <Project Path="Heladeria.Enums/Heladeria.Enums.csproj" />
+  <Project Path="Heladeria.Repository/Heladeria.Repository.csproj" />
+  <Project Path="Heladeria.Services/Heladeria.Services.csproj" />
+  <Project Path="Heladeria.WebApi/Heladeria.WebApi.csproj" />
+</Solution>
