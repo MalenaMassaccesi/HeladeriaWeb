@@ -1,9 +1,9 @@
 <Solution>
-  <Project Path="Heladeria.Abstactions/Heladeria.Abstactions.csproj" />
+  <Project Path="Heladeria.Abstactions/Heladeria.Abstractions.csproj" />
   <Project Path="Heladeria.Application/Heladeria.Application.csproj" />
   <Project Path="Heladeria.DataAccess/Heladeria.DataAccess.csproj" />
   <Project Path="Heladeria.Entities/Heladeria.Entities.csproj" />
-  <Project Path="Heladeria.Enums/Heladeria.Enums.csproj" />
+  <Project Path="Heladeria.Enums/Heladeria.Enums.csproj" Id="68b725d5-ccfe-4dff-8c74-d03a9f8c3402" />
   <Project Path="Heladeria.Repository/Heladeria.Repository.csproj" />
   <Project Path="Heladeria.Services/Heladeria.Services.csproj" />
   <Project Path="Heladeria.WebApi/Heladeria.WebApi.csproj" />

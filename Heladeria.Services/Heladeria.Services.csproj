@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Heladeria.Abstactions\Heladeria.Abstactions.csproj" />
+    <ProjectReference Include="..\Heladeria.Abstactions\Heladeria.Abstractions.csproj" />
   </ItemGroup>
 
 </Project>
